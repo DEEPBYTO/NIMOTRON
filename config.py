@@ -1,6 +1,6 @@
 # NIMO-1 Configuration
 
-MODEL_NAME = "NIMO-1"
+MODEL_NAME = "NIMOTRON-1"
 MODEL_VERSION = "0.1.0"
 
 # Neural network settings
